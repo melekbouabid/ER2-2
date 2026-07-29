@@ -1,0 +1,15 @@
+{
+    "configurations": [
+        {
+            "name": "Containers: Node.js Launch",
+            "type": "docker",
+            "request": "launch",
+            "preLaunchTask": "docker-run: debug",
+            "platform": "node",
+            "node": {
+                "package": "${workspaceFolder}/escape - Copie/backend/package.json",
+                "localRoot": "${workspaceFolder}/escape - Copie/backend"
+            }
+        }
+    ]
+}

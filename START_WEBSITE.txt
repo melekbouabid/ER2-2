@@ -1,0 +1,185 @@
+===============================================================
+  THE ROOM — ESCAPE GAME  |  COMMENT DÉMARRER LE SITE
+===============================================================
+
+STRUCTURE DU PROJET
+-------------------
+  front/    → Site public + tableau de bord admin (React, Vite)
+  backend/  → Serveur API Express + PostgreSQL (+ tests)
+
+
+ÉTAPE 0 — Installer les dépendances (une seule fois)
+-----------------------------------------------------
+  cd "c:\Users\LENOVO\Desktop\escape - Copie"
+  npm run install:all
+
+
+ÉTAPE 1 — Démarrer PostgreSQL (la base de données)
+----------------------------------------------------
+Ouvrir PowerShell et exécuter :
+
+  & "C:\Program Files\PostgreSQL\18\bin\pg_ctl.exe" start -D "C:\Program Files\PostgreSQL\18\data"
+
+Pour arrêter PostgreSQL :
+
+  & "C:\Program Files\PostgreSQL\18\bin\pg_ctl.exe" stop -D "C:\Program Files\PostgreSQL\18\data"
+
+
+===============================================================
+  MODE DÉVELOPPEMENT (pour modifier le code)
+===============================================================
+
+Ouvrir 2 terminaux PowerShell dans le dossier du projet :
+
+  Terminal 1 — Backend Express (API) :
+    cd "c:\Users\LENOVO\Desktop\escape - Copie"
+    npm run dev:backend
+
+  Terminal 2 — Frontend React (Vite) :
+    cd "c:\Users\LENOVO\Desktop\escape - Copie"
+    npm run dev:front
+
+  Site public : http://localhost:5173
+  Admin       : http://localhost:5173/admin.html
+  (Vite redirige automatiquement /api vers le backend port 8081)
+
+
+===============================================================
+  MODE PRODUCTION (site final)
+===============================================================
+
+ÉTAPE 1 — Construire le frontend React :
+
+  cd "c:\Users\LENOVO\Desktop\escape - Copie"
+  npm run build
+
+ÉTAPE 2 — Démarrer le serveur :
+
+  Option A (simple) :
+    npm start
+
+  Option B (avec pm2 — reste actif en arrière-plan) :
+    pm2 restart escape-room
+    (ou la première fois : cd backend puis pm2 start server.js --name escape-room)
+
+  Site public : http://localhost:8081
+  Admin       : http://localhost:8081/admin   (ou /admin.html)
+  Santé       : http://localhost:8081/api/health
+
+  IMPORTANT : après chaque modification du code, refaire
+  "npm run build" puis "pm2 restart escape-room".
+
+
+===============================================================
+  TESTS (avant chaque déploiement)
+===============================================================
+
+  cd "c:\Users\LENOVO\Desktop\escape - Copie\backend"
+
+  npm test             → 14 tests d'intégration (le serveur doit tourner)
+  npm run test:load    → test de charge : 60 visiteurs simultanés
+                         (USERS=200 npm run test:load pour aller plus loin)
+  npm run email:test   → envoie un exemple de l'export mensuel Excel
+                         à l'adresse configurée dans l'admin
+                         (nécessite EMAIL_USER/EMAIL_PASS dans .env)
+
+
+===============================================================
+  IDENTIFIANTS ADMIN (par défaut — à changer avant déploiement)
+===============================================================
+
+  SUPER ADMIN
+  -----------
+  E-mail       : superadmin@gmail.com
+  Mot de passe : superadmin
+  Accès        : Accès complet (toutes les fonctionnalités)
+
+  ADMIN
+  -----
+  E-mail       : admin@gmail.com
+  Mot de passe : admin
+  Accès        : Réservations uniquement
+
+  Les comptes sont stockés en base (mots de passe chiffrés bcrypt).
+  Créer/supprimer des admins : tableau de bord → « Gérer les admins »
+  (mot de passe : 6 caractères minimum). Aucun mot de passe n'est
+  conservé dans le navigateur.
+
+
+===============================================================
+  À SAVOIR — FONCTIONNEMENT
+===============================================================
+
+  • SCÉNARIOS : le catalogue vit dans PostgreSQL. Toute modification
+    faite dans l'admin (horaires générés Première/Dernière séance,
+    disponibilité, nouveaux scénarios) est visible immédiatement par
+    tous les visiteurs, sur tous les appareils.
+
+  • RÉSERVATIONS : en ligne, un créneau à moins de 1h30 n'est pas
+    réservable (le client doit appeler) ; l'admin, lui, peut créer une
+    réservation manuelle à tout moment. Les scénarios d'une même salle
+    (Saw 1 / Saw 2) se bloquent mutuellement. Les réservations expirées
+    sont purgées automatiquement.
+
+  • NOTIFICATIONS : à chaque fin de mois, toutes les notifications du
+    mois écoulé sont envoyées en fichier Excel à l'adresse configurée
+    (admin → Notifications → Export mensuel automatique), puis
+    supprimées automatiquement du tableau de bord.
+
+  • EXPORTS : bouton « Exporter Excel (planning) » = un onglet par
+    semaine, jours × salles, cellules colorées. Bouton « Exporter PDF »
+    = liste des réservations.
+
+
+===============================================================
+  CONFIGURATION (fichier backend\.env)
+===============================================================
+
+  Toute la configuration se trouve dans backend\.env :
+  port, base de données, JWT_SECRET, e-mail, ALLOWED_ORIGINS.
+  Un modèle est fourni dans backend\.env.example.
+
+  E-MAIL (OBLIGATOIRE pour : confirmations/refus automatiques aux
+  clients, bouton « Envoyer e-mail », export mensuel des notifications) :
+    EMAIL_USER=votre_email@gmail.com
+    EMAIL_PASS=votre_mot_de_passe_application   ← Mot de passe d'application Gmail
+    EMAIL_FROM="The Room" <votre_email@gmail.com>
+
+  Comment obtenir un mot de passe d'application Gmail :
+    1. myaccount.google.com → Sécurité → Validation en 2 étapes (activer)
+    2. myaccount.google.com/apppasswords
+    3. Créer un mot de passe pour "Courrier" → copier les 16 caractères
+    4. Le coller comme EMAIL_PASS dans backend\.env
+    5. Vérifier : cd backend puis npm run email:test
+    6. Redémarrer : pm2 restart escape-room
+
+  DÉPLOIEMENT SUR UN VRAI DOMAINE :
+    ALLOWED_ORIGINS=https://votresite.com
+    (et servir le site en HTTPS)
+
+
+===============================================================
+  INFORMATIONS BASE DE DONNÉES
+===============================================================
+
+  Type        : PostgreSQL 18
+  Hôte        : localhost
+  Port        : 5433
+  Base        : escape_room
+  Utilisateur : postgres
+  Mot de passe : (voir backend\.env)
+
+  Les tables sont créées et migrées automatiquement au démarrage du
+  serveur (réservations, notifications, scénarios, admins, réglages,
+  overrides). Aucune commande SQL manuelle n'est nécessaire.
+
+
+===============================================================
+  DOSSIER _legacy
+===============================================================
+
+  Le dossier _legacy contient les anciens fichiers (ancien backend
+  Java, ancien index.html, anciens node_modules). Le site ne les
+  utilise plus. Vous pouvez supprimer ce dossier quand vous voulez.
+
+===============================================================

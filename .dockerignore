@@ -1,0 +1,13 @@
+.git
+.github
+.vscode
+.sixth
+_legacy
+**/node_modules
+**/dist
+**/.env
+**/.DS_Store
+backend/.env
+front/.env
+admin/.env
+user/.env

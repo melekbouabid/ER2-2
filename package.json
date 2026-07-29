@@ -1,0 +1,15 @@
+{
+  "name": "the-room-escape-game",
+  "version": "1.0.0",
+  "description": "The Room escape game — user/admin front workspace, shared helpers, and Express/PostgreSQL API",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix front && npm install --prefix backend",
+    "dev:front": "npm run dev --prefix front",
+    "dev:backend": "npm run dev --prefix backend",
+    "build": "npm run build --prefix front",
+    "start": "npm start --prefix backend",
+    "migrate": "npm run migrate --prefix backend",
+    "seed": "npm run seed --prefix backend"
+  }
+}

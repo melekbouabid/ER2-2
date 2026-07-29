@@ -1,0 +1,244 @@
+[
+  {
+    "id": "scenario-jigsaw-1",
+    "name": "Saw Chapter 1",
+    "story": "saw",
+    "image": "/img/saw1.jpg",
+    "video": "/videos/saw1.mp4",
+    "players": "2 – 8 joueurs",
+    "duration": "60 min",
+    "difficulty": "Medium",
+    "successRate": "24%",
+    "description": "Une voix vous enferme dans le jeu de Jigsaw. Résoudre ou mourir : vous avez 60 minutes.",
+    "access": [
+      "♿",
+      "💡",
+      "🚫 Crawl"
+    ],
+    "bookingName": "Saw Chapter 1",
+    "detailEyebrow": "Scénario · Salle 1",
+    "detailTitle": "SAW CHAPTER 1",
+    "detailDescription": "Saurez-vous survivre au jeu de Jigsaw ? Vous ouvrez les yeux dans l'obscurité totale, votre cœur battant à tout rompre. Une voix sinistre résonne : « Je veux jouer à un jeu… ». Résolvez les énigmes et échappez-vous avant qu'il ne soit trop tard. « Vivre ou mourir… à vous de choisir. »",
+    "pricingHtml": "2 joueurs: <strong>40 TND</strong>/pers · 3 joueurs: <strong>35 TND</strong>/pers · 4+: <strong>30 TND</strong>/pers",
+    "tags": {
+      "time": "60 min",
+      "difficultyClass": "diff-medium"
+    },
+    "slots": [
+      "10:30 - 12:00",
+      "12:00 - 13:30",
+      "13:30 - 15:00",
+      "15:00 - 16:30",
+      "16:30 - 18:00",
+      "18:00 - 19:30",
+      "19:30 - 21:00",
+      "21:00 - 22:30",
+      "22:30 - 00:00",
+      "00:00 - 01:30"
+    ],
+    "available": true,
+    "detailPlayers": "👥 2 – 8 joueurs",
+    "detailDifficulty": "⚡ Medium"
+  },
+  {
+    "id": "scenario-jigsaw",
+    "name": "Saw Chapter 2",
+    "story": "saw",
+    "image": "/img/saw2.png",
+    "video": "/videos/saw.mp4",
+    "players": "2 – 8 joueurs",
+    "duration": "60 min",
+    "difficulty": "Hard",
+    "successRate": "2.8%",
+    "description": "Vous ouvrez les yeux dans l'obscurité totale, votre cœur battant à tout rompre. 60 minutes pour sortir vivant.",
+    "access": [
+      "♿ Partiel",
+      "⚠️ Strobes",
+      "🚶 Crawl"
+    ],
+    "bookingName": "Saw Chapter 2",
+    "detailEyebrow": "Scénario · Salle 2",
+    "detailTitle": "SAW CHAPTER 2",
+    "detailDescription": "Saurez-vous survivre au jeu de Jigsaw ? Vous ouvrez les yeux dans l'obscurité totale, votre cœur battant à tout rompre. Une voix sinistre résonne : « Je veux jouer à un jeu… ». Votre mission est simple : résoudre les énigmes et trouver un moyen de vous échapper avant qu'il ne soit trop tard.",
+    "pricingHtml": "2 joueurs: <strong>40 TND</strong>/pers · 3 joueurs: <strong>35 TND</strong>/pers · 4+: <strong>30 TND</strong>/pers",
+    "tags": {
+      "time": "60 min",
+      "difficultyClass": "diff-hard"
+    },
+    "slots": [
+      "10:30 - 12:00",
+      "12:00 - 13:30",
+      "13:30 - 15:00",
+      "15:00 - 16:30",
+      "16:30 - 18:00",
+      "18:00 - 19:30",
+      "19:30 - 21:00",
+      "21:00 - 22:30",
+      "22:30 - 00:00",
+      "00:00 - 01:30"
+    ],
+    "available": true,
+    "detailPlayers": "👥 2 – 8 joueurs",
+    "detailDifficulty": "⚡ Hard"
+  },
+  {
+    "id": "scenario-pirates",
+    "name": "Pirates des Caraïbes",
+    "image": "/img/pirates.png",
+    "video": "/videos/pirates.mp4",
+    "players": "2 – 6 joueurs",
+    "duration": "60 min",
+    "difficulty": "Aventure",
+    "successRate": "56%",
+    "description": "Bloqués dans le navire de Barbe Noire, vous devez découvrir le trésor et sortir vivants.",
+    "access": [
+      "♿",
+      "💡",
+      "🚫 Crawl"
+    ],
+    "bookingName": "Pirates des Caraibes",
+    "detailEyebrow": "Scénario · Aventure",
+    "detailTitle": "PIRATES DES CARAÏBES",
+    "detailDescription": "Vous êtes des aventuriers audacieux à bord du légendaire navire de Barbe Noire. En quête du célèbre trésor des lingots d'or, vous explorez le bateau, mais un piège se referme soudain sur vous. Résolvez les énigmes, déjouez les pièges et échappez-vous avec le trésor avant qu'il ne soit trop tard.",
+    "pricingHtml": "2 joueurs: <strong>40 TND</strong>/pers · 3 joueurs: <strong>35 TND</strong>/pers · 4+: <strong>30 TND</strong>/pers",
+    "tags": {
+      "time": "60 min",
+      "difficultyClass": "diff-medium"
+    },
+    "slots": [
+      "10:30 - 12:00",
+      "12:00 - 13:30",
+      "13:30 - 15:00",
+      "15:00 - 16:30",
+      "16:30 - 18:00",
+      "18:00 - 19:30",
+      "19:30 - 21:00",
+      "21:00 - 22:30",
+      "22:30 - 00:00",
+      "00:00 - 01:30"
+    ],
+    "available": true,
+    "detailPlayers": "👥 2 – 6 joueurs",
+    "detailDifficulty": "⚡ Medium"
+  },
+  {
+    "id": "scenario-lecter",
+    "name": "Le Cannibal",
+    "image": "/img/cannibal.png",
+    "video": "/videos/cannibal.mp4",
+    "players": "3 – 8 joueurs",
+    "duration": "60 min",
+    "difficulty": "Horreur",
+    "successRate": "0%",
+    "description": "Vous infiltrez l'hôpital du Dr Lecter. Le moindre faux pas devient fatal.",
+    "access": [
+      "♿ Partiel",
+      "⚠️ Faible lumière",
+      "🚶 Crawl"
+    ],
+    "bookingName": "Le Cannibal",
+    "detailEyebrow": "Scénario · Horreur",
+    "detailTitle": "LE CANNIBAL",
+    "detailDescription": "Votre ami journaliste disparaît alors qu'il enquête sur de mystérieuses disparitions. Votre enquête vous mène à un ancien hôpital psychiatrique abandonné, où le Dr Lecter retient ses proies. Serez-vous assez courageux pour entrer… et assez malins pour ressortir ?",
+    "pricingHtml": "2 joueurs: <strong>40 TND</strong>/pers · 3 joueurs: <strong>35 TND</strong>/pers · 4+: <strong>30 TND</strong>/pers",
+    "tags": {
+      "time": "60 min",
+      "difficultyClass": "diff-hard"
+    },
+    "slots": [
+      "10:30 - 12:00",
+      "12:00 - 13:30",
+      "13:30 - 15:00",
+      "15:00 - 16:30",
+      "16:30 - 18:00",
+      "18:00 - 19:30",
+      "19:30 - 21:00",
+      "21:00 - 22:30",
+      "22:30 - 00:00",
+      "00:00 - 01:30"
+    ],
+    "available": true,
+    "detailPlayers": "👥 3 – 8 joueurs",
+    "detailDifficulty": "⚡ Hard"
+  },
+  {
+    "id": "scenario-guantanamo",
+    "name": "Guantánamo",
+    "image": "/img/gaw.png",
+    "video": "/videos/quantanamo.mp4",
+    "players": "4 – 9 joueurs",
+    "duration": "60 min",
+    "difficulty": "Évasion",
+    "successRate": "11%",
+    "description": "Une prison, un contact corrompu et 60 minutes pour disparaître avant l'alarme générale.",
+    "access": [
+      "♿ Partiel",
+      "💡",
+      "🚫 Crawl"
+    ],
+    "bookingName": "Guantanamo",
+    "detailEyebrow": "Scénario · Évasion",
+    "detailTitle": "GUANTÁNAMO",
+    "detailDescription": "Emprisonnés dans le célèbre centre de détention de Guantánamo, un gardien corrompu est prêt à vous aider. Vous avez 60 minutes pour suivre ses instructions et trouver votre chemin vers la liberté. L'évasion ou l'exécution… tout dépend de vous.",
+    "pricingHtml": "2 joueurs: <strong>40 TND</strong>/pers · 3 joueurs: <strong>35 TND</strong>/pers · 4+: <strong>30 TND</strong>/pers",
+    "tags": {
+      "time": "60 min",
+      "difficultyClass": "diff-hard"
+    },
+    "slots": [
+      "10:30 - 12:00",
+      "12:00 - 13:30",
+      "13:30 - 15:00",
+      "15:00 - 16:30",
+      "16:30 - 18:00",
+      "18:00 - 19:30",
+      "19:30 - 21:00",
+      "21:00 - 22:30",
+      "22:30 - 00:00",
+      "00:00 - 01:30"
+    ],
+    "available": true,
+    "detailPlayers": "👥 4 – 9 joueurs",
+    "detailDifficulty": "⚡ Hard"
+  },
+  {
+    "id": "scenario-mafia",
+    "name": "Mafia",
+    "image": "/img/mafia.png",
+    "video": "/videos/mafia.mp4",
+    "players": "3 – 9 joueurs",
+    "duration": "60 min",
+    "difficulty": "Hard",
+    "successRate": "16%",
+    "description": "Le temps presse… Démantelez la mafia avant qu'il ne soit trop tard. Infiltration en cours.",
+    "access": [
+      "♿",
+      "⚠️ Dynamic lights",
+      "🚫 Crawl"
+    ],
+    "bookingName": "Mafia",
+    "detailEyebrow": "Scénario · Infiltration",
+    "detailTitle": "MAFIA",
+    "detailDescription": "Le temps presse… Démantelez la mafia avant qu'il ne soit trop tard. Infiltration en cours. Objectif : anéantir le cartel. La chute du cartel commence maintenant.",
+    "pricingHtml": "2 joueurs: <strong>40 TND</strong>/pers · 3 joueurs: <strong>35 TND</strong>/pers · 4+: <strong>30 TND</strong>/pers",
+    "tags": {
+      "time": "60 min",
+      "difficultyClass": "diff-hard"
+    },
+    "slots": [
+      "10:30 - 12:00",
+      "12:00 - 13:30",
+      "13:30 - 15:00",
+      "15:00 - 16:30",
+      "16:30 - 18:00",
+      "18:00 - 19:30",
+      "19:30 - 21:00",
+      "21:00 - 22:30",
+      "22:30 - 00:00",
+      "00:00 - 01:30"
+    ],
+    "available": true,
+    "detailPlayers": "👥 3 – 9 joueurs",
+    "detailDifficulty": "⚡ Hard"
+  }
+]
